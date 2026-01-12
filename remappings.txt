@@ -1,0 +1,6 @@
+@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/
+erc6551/=lib/reference/src/
+forge-std/=lib/forge-std/src/
+encrypted-types/=node_modules/encrypted-types/
+@fhevm/=/mnt/c/Users/Prince/Desktop/AgentFi_Defy/contracts/node_modules/@fhevm/
+fhevm/=/mnt/c/Users/Prince/Desktop/AgentFi_Defy/contracts/node_modules/@fhevm/solidity/
